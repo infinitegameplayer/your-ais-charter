@@ -1,6 +1,6 @@
 # Your AI's Charter
 
-A CLAUDE.md for how Claude works with you, not just your code.
+A free, open CLAUDE.md for how Claude works with you, in code and beyond it.
 
 Most CLAUDE.md files describe a codebase. This one describes a working relationship: what your AI runs on its own, what it asks you first, the rules it holds every session and how it behaves when it acts in your name. It is the working agreement Lane Belone's own AI runs on, distilled into one file for yours.
 
